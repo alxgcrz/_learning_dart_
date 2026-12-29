@@ -14,7 +14,7 @@ function printMenu() {
   options.forEach(opt => {
     console.log(`  [${opt.key}] ${opt.name} (${opt.alias})`);
   });
-  console.log('  [Enter] por defecto: Edge');
+  console.log('  [Enter] por defecto: Firefox');
 }
 
 function run(browser) {
@@ -26,7 +26,7 @@ function getBrowserFromKey(key) {
   const match = options.find(opt =>
     opt.key === key || opt.alias.toLowerCase() === key.toLowerCase()
   );
-  return match?.browser || 'msedge';
+  return match?.browser || 'firefox';
 }
 
 printMenu();
@@ -39,7 +39,7 @@ process.stdin.on('keypress', (str, key) => {
   process.stdin.pause();
 
   if (key.name === 'return') {
-    run('msedge');
+    run('firefox');
   } else {
     const browser = getBrowserFromKey(str);
     run(browser);
