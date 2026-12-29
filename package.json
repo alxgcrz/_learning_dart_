@@ -7,12 +7,6 @@
   "author": "@alxgcrz",
   "license": "CC-BY-4.0",
   "homepage": "https://alxgcrz.com/dart.html",
-  "engines": {
-    "live-server": "required"
-  },
-  "scripts": {
-    "live": "node live.js"
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/alxgcrz/_learning_dart_.git"

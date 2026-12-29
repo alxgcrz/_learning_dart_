@@ -6,6 +6,7 @@
 .npmrc
 /dist
 *.sh
+*.js
 ## --------------------
 
 # Created by https://www.gitignore.io/api/java,gradle,windows,intellij+all,visualstudiocode
